@@ -1,0 +1,10 @@
+problem:
+  R: 5
+  S: 1
+  P: 15
+  Q: 1
+  C: 25
+  K: 16
+  N: 1
+  Wstride: 2
+  shape: cnn-layer

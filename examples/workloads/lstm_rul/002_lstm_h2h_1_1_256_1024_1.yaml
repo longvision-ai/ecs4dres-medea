@@ -1,0 +1,9 @@
+problem:
+  R: 1
+  S: 1
+  P: 1
+  Q: 1
+  C: 256
+  K: 1024
+  N: 1
+  shape: cnn-layer
